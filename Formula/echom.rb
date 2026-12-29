@@ -1,7 +1,6 @@
 class Echom < Formula
   desc "Expose a local port through an echom server"
   homepage "https://github.com/infolab-dev/echom"
-  version "0.1.1"
   license "Apache-2.0"
 
   on_macos do
