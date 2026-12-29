@@ -1,11 +1,9 @@
 class Echom < Formula
   desc "Expose a local port through an echom server"
   homepage "https://github.com/infolab-dev/echom"
-  version "0.1.1"
-  license "Apache-2.0"
-
   url "https://github.com/infolab-dev/echom/releases/download/v0.1.1/echom-0.1.1-aarch64-apple-darwin.tar.gz"
   sha256 "692319f2538b0b6eeccf4556d66ba92fd02fb1c4583cbbd6d8f70931231a431a"
+  license "Apache-2.0"
 
   on_macos do
     on_intel do
