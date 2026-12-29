@@ -10,4 +10,4 @@ That installs `echom`. The server is deployed separately.
 
 ## Updating the formula
 
-After a new [echom release](https://github.com/infolab-dev/echom/releases), update the version in the four download URLs in `Formula/echom.rb` and replace the `sha256` values with the matching lines from that release's `SHA256SUMS`.
+After a new [echom release](https://github.com/infolab-dev/echom/releases), set `version` in `Formula/echom.rb`, update the four download URLs, and replace the `sha256` values with the matching lines from that release's `SHA256SUMS`.
